@@ -18,12 +18,12 @@ export const Header = () => {
         </h2>
         <div className='mt-2'>
           <h3>Languages</h3>
-          <p className='(max-w-xs leading-normal text-slate-500'>JavaScript | Typescript | Solidity</p>
+          <p className='(max-w-xs leading-normal text-slate-300/80'>JavaScript | Typescript | Solidity</p>
         </div>
 
         <div className='mt-2'>
           <h3>Frameworks</h3>
-          <p className='(max-w-xs leading-normal text-slate-500'>
+          <p className='(max-w-xs leading-normal text-slate-400'>
             React.js | Next.js | Node.js | Express.js <br />
             Nest.js | PostgresSQL | MongoDB
           </p>

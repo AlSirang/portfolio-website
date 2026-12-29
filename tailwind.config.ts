@@ -9,7 +9,8 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        background: '#16161a'
+        background: '#16161a',
+        secondary: 'hsl(var(--secondary))'
       }
     }
   },

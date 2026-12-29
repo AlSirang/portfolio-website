@@ -2,6 +2,15 @@
 @tailwind components;
 @tailwind utilities;
 
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 240 10% 3.9%;
+    --primary: 240 5.9% 10%;
+    --secondary: 240 3.8% 46.1%;
+  }
+}
+
 * {
   scroll-behavior: smooth;
 }

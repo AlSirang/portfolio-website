@@ -57,6 +57,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <meta property='og:description' content={description} />
         <meta property='og:image' content='/images/me.jpg' />
         <meta property='og:type' content='website' />
+        <meta name='google-adsense-account' content='ca-pub-9016180750893982' />
       </head>
       <body
         className={cn(
